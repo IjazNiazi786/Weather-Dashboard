@@ -1,0 +1,204 @@
+/* Global font and layout */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* --------------------------------- */
+/* INTRO SCREEN */
+/* --------------------------------- */
+
+.intro-body {
+  height: 100vh;
+  width: 100vw;
+  background-image: url('https://images.unsplash.com/photo-1524429656589-6633a470097c?auto=format&fit=crop&w=1400&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.intro-landscape {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  border-radius: 40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  padding: 40px 60px;
+  width: 80%;
+  max-width: 1100px;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.intro-left {
+  flex: 1;
+  text-align: center;
+}
+
+.intro-right {
+  flex: 1;
+  text-align: left;
+  padding-left: 40px;
+  color: #fff;
+}
+
+.intro-illustration {
+  width: 180px;
+}
+
+.intro-title {
+  font-size: 48px;
+  color: #fff;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.intro-title .highlight {
+  font-weight: 300;
+  color: #f0f0f0;
+}
+
+.intro-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #B2868E;
+  color: #fff;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 18px;
+  transition: background 0.3s ease;
+}
+
+.intro-btn:hover {
+  background: #B2497E;
+}
+
+/* --------------------------------- */
+/* DASHBOARD PAGE */
+/* --------------------------------- */
+
+body {
+  background-image: url('https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+}
+
+.container h1 {
+  margin-bottom: 25px;
+  font-size: 2rem;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #333;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ff9800;
+  color: #fff;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.search-box button:hover {
+  background-color: #e67600;
+}
+
+.weather-card {
+  animation: fadeIn 0.5s ease-in;
+  margin-top: 20px;
+}
+
+.top h2 {
+  margin: 0;
+}
+
+#dateToday {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.icon-temp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 15px 0;
+}
+
+.icon-temp img {
+  width: 100px;
+}
+
+.desc {
+  font-style: italic;
+  margin-bottom: 5px;
+  text-transform: capitalize;
+}
+
+.info {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.info div h4 {
+  margin-bottom: 5px;
+}
+
+.hidden {
+  display: none;
+}
+
+.error {
+  color: #ff4f4f;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
